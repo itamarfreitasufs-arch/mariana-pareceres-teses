@@ -26,4 +26,4 @@ Não substitui a leitura da tese. A verificação prova que o trecho existe na p
 
 ## Licença
 
-A definir pelo autor.
+Protocolo e documentação sob CC BY 4.0; `scripts/anotar_e_verificar.py` sob MIT. Veja [LICENSE.md](LICENSE.md).
