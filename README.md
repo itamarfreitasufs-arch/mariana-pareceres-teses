@@ -8,6 +8,7 @@ Concepção do protocolo: Itamar Freitas. Contribuição (v1.3, legenda de cores
 
 - `SKILL.md`: instruções operacionais.
 - `references/protocolo.md`: protocolo completo (v1.3), com a estrutura de 14 partes do parecer e o padrão de evidência.
+- `references/fundamentacao.md`: correspondências teóricas propostas para cada critério do protocolo, com estatuto e nível de acesso a cada obra.
 - `scripts/anotar_e_verificar.py`: verifica que cada trecho existe na página indicada e grava o PDF marcado.
 
 ## Uso do script
